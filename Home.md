@@ -56,8 +56,5 @@ import 'package:modash/modash.dart';
 </details>
 
 ### 工具 (Util)
-* [clone_deep](https://github.com/Bonway/Modash/wiki/util/clone_deep)
-* [clone_deep](util/clone_deep.md)
-<!-- <details>
-  <summary><a href="Util/CloneDeep.md">clone_deep</a></summary>
-</details> -->
+* [clone_deep](https://github.com/Bonway/Modash/wiki/clone_deep)
+* [clone_deep](clone_deep.md)
