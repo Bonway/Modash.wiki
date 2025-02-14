@@ -26,34 +26,19 @@ import 'package:modash/modash.dart';
 ## 模块
 
 ### 数组 (Array)
-<details>
-  <summary>展开查看</summary>
-  提供数组相关的实用方法，例如 \`chunk\`, \`flatten\`, \`uniq\` 等。
-</details>
+
 
 ### 集合 (Collection)
-<details>
-  <summary>展开查看</summary>
-  包含集合相关的函数，如 \`groupBy\`, \`mapKeys\`。
-</details>
+
 
 ### 函数 (Function)
-<details>
-  <summary>展开查看</summary>
-  提供 \`debounce\`, \`throttle\` 等函数操作工具。
-</details>
+
 
 ### 对象 (Object)
-<details>
-  <summary>展开查看</summary>
-  包含对象操作方法，如 \`merge\`, \`omit\`。
-</details>
+
 
 ### 字符串 (String)
-<details>
-  <summary>展开查看</summary>
-  提供字符串操作方法，如 \`camelCase\`, \`kebabCase\`。
-</details>
+
 
 ### 工具 (Util)
 * [clone_deep](https://github.com/Bonway/Modash/wiki/clone_deep)
