@@ -5,6 +5,8 @@
   - [数组 (Array)](https://github.com/Bonway/Modash/wiki/#数组-array)
   - [集合 (Collection)](https://github.com/Bonway/Modash/wiki/#集合-collection)
   - [函数 (Function)](https://github.com/Bonway/Modash/wiki/#函数-function)
+    - [debounce](https://github.com/Bonway/Modash/wiki/debounce)
+    - [throttle](https://github.com/Bonway/Modash/wiki/throttle)
   - [对象 (Object)](https://github.com/Bonway/Modash/wiki/#对象-object)
   - [字符串 (String)](https://github.com/Bonway/Modash/wiki/#字符串-string)
   - [工具 (Util)](https://github.com/Bonway/Modash/wiki/#工具-util)

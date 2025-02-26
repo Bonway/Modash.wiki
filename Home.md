@@ -32,7 +32,8 @@ import 'package:modash/modash.dart';
 
 
 ### 函数 (Function)
-
+* [debounce](https://github.com/Bonway/Modash/wiki/debounce)
+* [throttle](https://github.com/Bonway/Modash/wiki/throttle)
 
 ### 对象 (Object)
 
